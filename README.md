@@ -1,6 +1,6 @@
 # Alexander
 
-Web developer from Kazakhstan. I build web applications in TypeScript and React, from the interface to the server and the database. Most of my work is in private repositories.
+Web developer from Kazakhstan with 3+ years of experience. I build web applications in TypeScript and React, from the interface to the server and the database. Most of my work is in private repositories.
 
 **Languages:** TypeScript, JavaScript, C#, Python, SQL\
 **Frontend:** React, Next.js, Astro, React Native, Three.js\
