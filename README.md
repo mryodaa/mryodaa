@@ -2,6 +2,10 @@
 
 Web developer from Kazakhstan. I build web applications in TypeScript and React, from the interface to the server and the database. Most of my work is in private repositories.
 
-**Frontend:** TypeScript, React, Astro, Three.js, Tailwind CSS\
-**Backend:** Node.js, C# / .NET, Python, MySQL, PostgreSQL\
-**Tools:** Git, Docker, Linux, Vite, Figma
+**Languages:** TypeScript, JavaScript, C#, Python, SQL\
+**Frontend:** React, Next.js, Astro, React Native, Three.js\
+**State and data:** React Query, Zustand, Redux Toolkit, React Hook Form, Zod, Axios\
+**UI:** Tailwind CSS, SCSS, MUI, Ant Design, shadcn/ui, Styled Components, Storybook\
+**Backend:** Node.js, ASP.NET Core, SignalR, WebSockets, PostgreSQL, MySQL\
+**Testing and quality:** Vitest, Jest, React Testing Library, ESLint, Prettier, Biome\
+**Tools:** Git, GitLab CI, Docker, Linux, Vite, Webpack, Figma
