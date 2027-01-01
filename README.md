@@ -10,6 +10,22 @@ Web developer from Kazakhstan with 3+ years of experience. I build web applicati
 **Testing and quality:** Vitest, Jest, React Testing Library, ESLint, Prettier, Biome\
 **Tools:** Git, GitLab CI, Docker, Linux, Vite, Webpack, Figma
 
-<!-- stats:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="260" alt="Coding time, last 30 days: 41 h 15 min"></picture>
-<!-- stats:end -->
+## Coding time
+
+<details>
+<summary><b>Week</b></summary>
+<br>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-week-dark-small.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-week-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-week-dark.svg"><img src="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-week-light.svg" alt="Coding time, last 7 days"></picture>
+</details>
+
+<details open>
+<summary><b>Month</b></summary>
+<br>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-month-dark-small.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-month-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-month-dark.svg"><img src="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-month-light.svg" alt="Coding time, last 30 days"></picture>
+</details>
+
+<details>
+<summary><b>Year</b></summary>
+<br>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-year-dark-small.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-year-light-small.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-year-dark.svg"><img src="https://raw.githubusercontent.com/mryodaa/mryodaa/stats/time-year-light.svg" alt="Coding time, last 12 months"></picture>
+</details>
